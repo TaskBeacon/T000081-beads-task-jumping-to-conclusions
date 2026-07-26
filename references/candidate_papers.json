@@ -1,0 +1,557 @@
+[
+  {
+    "id": "W2205822557",
+    "title": "Think twice: Impulsivity and decision making in obsessive\u2013compulsive disorder",
+    "authors": [
+      "Giacomo Grassi",
+      "Stefano Pallanti",
+      "Lorenzo Righi",
+      "Martijn Figee",
+      "Mariska Mantione",
+      "Damiaan Denys",
+      "Daniele Piccagliani",
+      "Alessandro Rossi",
+      "Paolo Stratta"
+    ],
+    "year": 2015,
+    "journal": "Journal of Behavioral Addictions",
+    "doi_or_url": "https://doi.org/10.1556/2006.4.2015.039",
+    "citation_count": 136,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2348911916",
+    "title": "\u2018Jumping to conclusions\u2019 data-gathering bias in psychosis and other psychiatric disorders \u2014 Two meta-analyses of comparisons between patients and healthy individuals",
+    "authors": [
+      "Suzanne Ho\u2010wai So",
+      "Nicolson Yat-Fan Siu",
+      "Hau-Lam Wong",
+      "Wai Chan",
+      "Philippa Garety"
+    ],
+    "year": 2016,
+    "journal": "Clinical Psychology Review",
+    "doi_or_url": "https://doi.org/10.1016/j.cpr.2016.05.001",
+    "citation_count": 136,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2806186080",
+    "title": "Impulsivity and decision-making in obsessive-compulsive disorder after effective deep brain stimulation or treatment as usual",
+    "authors": [
+      "Giacomo Grassi",
+      "Martijn Figee",
+      "Pieter Ooms",
+      "Lorenzo Righi",
+      "Takashi Nakamae",
+      "Stefano Pallanti",
+      "Rick Schuurman",
+      "Damiaan Denys"
+    ],
+    "year": 2018,
+    "journal": "CNS Spectrums",
+    "doi_or_url": "https://doi.org/10.1017/s1092852918000846",
+    "citation_count": 27,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2578068821",
+    "title": "Psychotic Experiences and Overhasty Inferences Are Related to Maladaptive Learning",
+    "authors": [
+      "Heiner Stuke",
+      "Heiner Stuke",
+      "Hannes Stuke",
+      "Hannes Stuke",
+      "Veith Weilnhammer",
+      "Katharina Schmack"
+    ],
+    "year": 2017,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1005328",
+    "citation_count": 26,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3189994905",
+    "title": "Dynamic Representation of the Subjective Value of Information",
+    "authors": [
+      "Kenji Kobayashi",
+      "Sangil Lee",
+      "Alexandre L. S. Filipowicz",
+      "Kara D. McGaughey",
+      "Joseph W. Kable",
+      "Matthew R. Nassar"
+    ],
+    "year": 2021,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.0423-21.2021",
+    "citation_count": 23,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4396610377",
+    "title": "Neural mechanisms of information seeking",
+    "authors": [
+      "Kenji Kobayashi",
+      "Joseph W. Kable"
+    ],
+    "year": 2024,
+    "journal": "Neuron",
+    "doi_or_url": "https://doi.org/10.1016/j.neuron.2024.04.008",
+    "citation_count": 19,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3015280756",
+    "title": "Glutamatergic Contribution to Probabilistic Reasoning and Jumping to Conclusions in Schizophrenia: A Double-Blind, Randomized Experimental Trial",
+    "authors": [
+      "Wolfgang Strube",
+      "Louise Marshall",
+      "Graziella Quattrocchi",
+      "Simon Little",
+      "Camelia Lucia Cimpianu",
+      "Miriam Ulbrich",
+      "Thomas Schneider-Axmann",
+      "Peter Falkai",
+      "Alkomiet Hasan",
+      "Sven Bestmann"
+    ],
+    "year": 2020,
+    "journal": "Biological Psychiatry",
+    "doi_or_url": "https://doi.org/10.1016/j.biopsych.2020.03.018",
+    "citation_count": 16,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3201034638",
+    "title": "Unstable Belief Formation and Slowed Decision-making: Evidence That the Jumping-to-Conclusions Bias in Schizophrenia Is Not Linked to Impulsive Decision-making",
+    "authors": [
+      "Wolfgang Strube",
+      "Camelia Lucia Cimpianu",
+      "Miriam Ulbrich",
+      "\u00d6mer \u00d6zt\u00fcrk",
+      "Thomas Schneider-Axmann",
+      "Peter Falkai",
+      "Louise Marshall",
+      "Sven Bestmann",
+      "Alkomiet Hasan"
+    ],
+    "year": 2021,
+    "journal": "Schizophrenia Bulletin",
+    "doi_or_url": "https://doi.org/10.1093/schbul/sbab108",
+    "citation_count": 12,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4386826053",
+    "title": "Feeling uncertain despite knowing the risk: Patients with OCD (but not controls) experience known and unknown probabilistic decisions as similarly distressing and uncertain",
+    "authors": [
+      "Ryan J. Jacoby",
+      "Abigail Szkutak",
+      "Jin Yong Shin",
+      "Jennifer S. Lerner",
+      "Sabine Wilhelm"
+    ],
+    "year": 2023,
+    "journal": "Journal of Obsessive-Compulsive and Related Disorders",
+    "doi_or_url": "https://doi.org/10.1016/j.jocrd.2023.100842",
+    "citation_count": 8,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4392236730",
+    "title": "Associations of conservatism and jumping to conclusions biases with aberrant salience and default mode network",
+    "authors": [
+      "Jun Miyata",
+      "Akihiko Sasamoto",
+      "Takahiro Ezaki",
+      "Masanori Isobe",
+      "Takanori Kochiyama",
+      "Naoki Masuda",
+      "Yasuo Mori",
+      "Yuki Sakai",
+      "Nobukatsu Sawamoto",
+      "Shisei Tei",
+      "Shiho Ubukata",
+      "Toshihiko Aso"
+    ],
+    "year": 2024,
+    "journal": "Psychiatry and Clinical Neurosciences",
+    "doi_or_url": "https://doi.org/10.1111/pcn.13652",
+    "citation_count": 8,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4402748181",
+    "title": "Individual differences in belief updating and phasic arousal are related to psychosis proneness",
+    "authors": [
+      "Peter R. Murphy",
+      "Katarina Krkovic",
+      "Gina Monov",
+      "Natalia Kudlek",
+      "Tania M. Lincoln",
+      "Tobias H. Donner"
+    ],
+    "year": 2024,
+    "journal": "Communications Psychology",
+    "doi_or_url": "https://doi.org/10.1038/s44271-024-00140-2",
+    "citation_count": 6,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4308417173",
+    "title": "Bayesian reasoning with emotional material in patients with schizophrenia",
+    "authors": [
+      "Ver\u00f3nica Romero\u2010Ferreiro",
+      "Rosario Susi Garc\u00eda",
+      "Eva Mar\u00eda S\u00e1nchez\u2010Morla",
+      "Paloma Mar\u0131\u0301-Beffa",
+      "Pablo Rodr\u00edguez-G\u00f3mez",
+      "Julia Amador",
+      "Eva M. Moreno",
+      "Carmen Romero",
+      "Natalia Mart\u00ednez-Garc\u00eda",
+      "Roberto Rodr\u00edguez\u2013Jim\u00e9nez"
+    ],
+    "year": 2022,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2022.827037",
+    "citation_count": 5,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4292374116",
+    "title": "Further validation of the Cognitive Biases Questionnaire for psychosis",
+    "authors": [
+      "Crystal Samson",
+      "Am\u00e9lie M. Achim",
+      "Veronik Sicard",
+      "Andy Gilker",
+      "Audrey Francoeur",
+      "Nicol\u00e1s Franck",
+      "Briana Cloutier",
+      "Charles\u2010\u00c9douard Gigu\u00e8re",
+      "Francelyne Jean-Baptiste",
+      "Tania Lecomte"
+    ],
+    "year": 2022,
+    "journal": "BMC Psychiatry",
+    "doi_or_url": "https://doi.org/10.1186/s12888-022-04203-8",
+    "citation_count": 4,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4385684357",
+    "title": "Jumping to conclusions bias, psychosis and impulsivity in early stages of Parkinson\u2019s disease",
+    "authors": [
+      "Ioanna Pachi",
+      "Vassilis Papadopoulos",
+      "Lida\u2010Alkisti Xenaki",
+      "Christos Koros",
+      "Athina Maria Simitsi",
+      "Anastasia Bougea",
+      "Maria Bozi",
+      "Nikos Papagiannakis",
+      "Rigas Filippos Soldatos",
+      "Dimitra Kolovou",
+      "George Pantes",
+      "Nikolaos Scarmeas"
+    ],
+    "year": 2023,
+    "journal": "Journal of Neurology",
+    "doi_or_url": "https://doi.org/10.1007/s00415-023-11904-x",
+    "citation_count": 2,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4392283713",
+    "title": "Paranoia and Data-Gathering Biases in Autism",
+    "authors": [
+      "Kristina Bennert",
+      "Mark Brosnan",
+      "Amy Canning",
+      "Ged Roberts",
+      "Ailsa Russell"
+    ],
+    "year": 2024,
+    "journal": "Journal of Autism and Developmental Disorders",
+    "doi_or_url": "https://doi.org/10.1007/s10803-024-06301-w",
+    "citation_count": 2,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4389571527",
+    "title": "A Bayesian model of the jumping-to-conclusions bias and its relationship to psychopathology",
+    "authors": [
+      "Nicole Tan",
+      "Yiyun Shou",
+      "Junwen Chen",
+      "Bruce K. Christensen"
+    ],
+    "year": 2023,
+    "journal": "Cognition & Emotion",
+    "doi_or_url": "https://doi.org/10.1080/02699931.2023.2287091",
+    "citation_count": 2,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4412040474",
+    "title": "Validation of a checklist-style intervention for mitigation of availability bias in professional designers",
+    "authors": [
+      "Anastasia Schauer",
+      "Habeeb Afolabi",
+      "Katherine Fu"
+    ],
+    "year": 2025,
+    "journal": "Design Science",
+    "doi_or_url": "https://doi.org/10.1017/dsj.2025.10006",
+    "citation_count": 1,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2525884791",
+    "title": "Neural Mechanisms of Uncertainty Processing in Children with Autism Spectrum Disorders",
+    "authors": [
+      "Cara R. Damiano"
+    ],
+    "year": 2019,
+    "journal": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+    "doi_or_url": "https://doi.org/10.17615/m00e-f584",
+    "citation_count": 1,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W7125107861",
+    "title": "Indecision and recency-weighted evidence integration in non-clinical and clinical settings",
+    "authors": [
+      "Magdalena del R\u00edo",
+      "Nadescha Trudel",
+      "Gita Prabhu",
+      "Laurence T. Hunt",
+      "Michael Moutoussis",
+      "Raymond J. Dolan",
+      "Tobias U. Hauser"
+    ],
+    "year": 2026,
+    "journal": "Nature Human Behaviour",
+    "doi_or_url": "https://doi.org/10.1038/s41562-025-02385-1",
+    "citation_count": 1,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4414361873",
+    "title": "The effect of state anxiety on jumping-to-conclusions bias in social anxiety: An experimental and computational modelling study",
+    "authors": [
+      "Nicole Tan",
+      "Yiyun Shou",
+      "Junwen Chen",
+      "Bruce K. Christensen"
+    ],
+    "year": 2025,
+    "journal": "Behaviour Research and Therapy",
+    "doi_or_url": "https://doi.org/10.1016/j.brat.2025.104859",
+    "citation_count": 1,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2343473322",
+    "title": "Personal Reality: Delusion in Law and Science",
+    "authors": [
+      "Joshua C. Tate"
+    ],
+    "year": 2016,
+    "journal": "OpenCommons - UConn (University of Connecticut)",
+    "doi_or_url": "https://openalex.org/W2343473322",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W95520098",
+    "title": "Framing God: Toward a Cognitive Account of Religious Rhetoric",
+    "authors": [
+      "Adam M. Lewis"
+    ],
+    "year": 2011,
+    "journal": "DigitalCommons - Kennesaw State University (Kennesaw State University)",
+    "doi_or_url": "https://openalex.org/W95520098",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W7152504559",
+    "title": "Heat stress impacts affective processes and risk-taking behaviour",
+    "authors": [
+      "Jannic W\u00e4lde",
+      "G\u00fcnter Amesberger",
+      "Sabine W\u00fcrth",
+      "Markus Reichert",
+      "Thomas Finkenzeller"
+    ],
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/s41598-026-47250-x",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

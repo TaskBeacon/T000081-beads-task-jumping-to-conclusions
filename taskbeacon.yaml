@@ -1,0 +1,24 @@
+id: T000081
+slug: beads-task-jumping-to-conclusions
+title: Beads Task / Jumping-to-Conclusions
+acquisition: behavior
+variant: classic-draws-to-decision
+cognitive_domain:
+  - probabilistic-reasoning
+  - evidence-sampling
+  - belief-updating
+maturity: draft
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: psyflow
+evidence:
+  - https://doi.org/10.1093/schbul/sbj021
+  - https://doi.org/10.1093/schbul/sbn069
+  - https://doi.org/10.1093/schbul/sbu187
+  - https://doi.org/10.1093/schbul/sbv150
+  - https://doi.org/10.1073/pnas.1305373110
+maintainer:
+  - TaskBeacon

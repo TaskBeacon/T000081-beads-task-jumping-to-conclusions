@@ -1,0 +1,36 @@
+version: 1
+updated: "2026-07-27"
+description: >-
+  Task-specific copy of the TaskBeacon high-impact whitelist. It adds the
+  historical pre-1983 title Journal of Experimental Psychology as an alias of
+  Journal of Experimental Psychology: General so the original urn/beads
+  probability-inference paper can be classified consistently.
+
+journals:
+  - name: "Journal of Experimental Psychology: General"
+    aliases:
+      - "Journal of Experimental Psychology: General"
+      - "J Exp Psychol Gen"
+      - "Journal of Experimental Psychology"
+  - name: "Biological Psychiatry"
+    aliases: ["Biological Psychiatry"]
+  - name: "Nature"
+    aliases: ["Nature"]
+  - name: "Science"
+    aliases: ["Science"]
+  - name: "Nature Neuroscience"
+    aliases: ["Nat Neurosci", "Nature Neuroscience"]
+  - name: "Nature Human Behaviour"
+    aliases: ["Nature Human Behaviour", "Nat Hum Behav"]
+  - name: "Neuron"
+    aliases: ["Neuron"]
+  - name: "Psychological Science"
+    aliases: ["Psychological Science"]
+  - name: "Journal of Cognitive Neuroscience"
+    aliases: ["Journal of Cognitive Neuroscience", "J Cogn Neurosci"]
+  - name: "Cerebral Cortex"
+    aliases: ["Cerebral Cortex"]
+  - name: "NeuroImage"
+    aliases: ["NeuroImage"]
+  - name: "Proceedings of the National Academy of Sciences"
+    aliases: ["PNAS", "Proc Natl Acad Sci U S A"]

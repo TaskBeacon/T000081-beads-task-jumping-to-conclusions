@@ -1,0 +1,121 @@
+task_id: T000081
+generated_at: '2026-07-26T16:36:27Z'
+selection_policy: literature_first_openalex_plus_protocol_audit
+citation_threshold: 100
+papers:
+- id: W2112455700
+  title: 'Data Gathering: Biased in Psychosis?'
+  authors:
+  - Frank Van Dael
+  - Dina Versmissen
+  - Inez Janssen
+  - Inez Myin-Germeys
+  - Jim van Os
+  - Lydia Krabbendam
+  year: 2005
+  journal: Schizophrenia Bulletin
+  doi_or_url: https://doi.org/10.1093/schbul/sbj021
+  citation_count: 197
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - classic draws-to-decision workflow
+  - 85:15 and 60:40 ratio manipulation
+  - continuous DTD outcome and JTC cutoffs
+  parameter_bindings:
+    task.ratios:
+    - '85:15'
+    - '60:40'
+    task.max_draws: 20
+  notes: OpenAlex citation count and open-access status checked 2026-07-27.
+- id: W2114083548
+  title: Reasoning Anomalies Associated With Delusions in Schizophrenia
+  authors:
+  - Robyn Langdon
+  - Philip B. Ward
+  - Max Coltheart
+  year: 2008
+  journal: Schizophrenia Bulletin
+  doi_or_url: https://doi.org/10.1093/schbul/sbn069
+  citation_count: 146
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - 85:15 two-jar decide version
+  - 20-draw sequence
+  - six-level decision-confidence response
+  parameter_bindings:
+    task.max_draws: 20
+    task.confidence_levels:
+    - 50
+    - 60
+    - 70
+    - 80
+    - 90
+    - 100
+  notes: OpenAlex citation count and open-access status checked 2026-07-27.
+- id: W2149279583
+  title: Jumping to Conclusions About the Beads Task? A Meta-analysis of Delusional
+    Ideation and Data-Gathering
+  authors:
+  - Robert M. Ross
+  - Ryan McKay
+  - Max Coltheart
+  - Robyn Langdon
+  year: 2015
+  journal: Schizophrenia Bulletin
+  doi_or_url: https://doi.org/10.1093/schbul/sbu187
+  citation_count: 211
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - canonical participant-visible jar and bead workflow
+  - draws-to-decision construct
+  - predetermined evidence sequence rationale
+  parameter_bindings:
+    analysis.primary_outcome: draws_to_decision
+  notes: OpenAlex citation count and open-access status checked 2026-07-27.
+- id: W2163505421
+  title: 'Psychosis, Delusions and the Jumping to Conclusions Reasoning Bias: A Systematic
+    Review and Meta-analysis'
+  authors:
+  - Robert Dudley
+  - Paul Taylor
+  - Sophie Wickham
+  - Paul Hutton
+  year: 2015
+  journal: Schizophrenia Bulletin
+  doi_or_url: https://doi.org/10.1093/schbul/sbv150
+  citation_count: 366
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - JTC operational definition
+  - easy and difficult task interpretation
+  - validity of draws-to-decision
+  parameter_bindings:
+    analysis.extreme_jtc_max_draws: 2
+  notes: OpenAlex citation count and open-access status checked 2026-07-27.
+- id: W2163456594
+  title: Dissociable Effects of Surprise and Model Update in Parietal and Anterior
+    Cingulate Cortex
+  authors:
+  - Jill X. O'Reilly
+  - Urs Schuffelgen
+  - Steven F. Cuell
+  - Timothy E. J. Behrens
+  - Rogier B. Mars
+  - Matthew F. S. Rushworth
+  year: 2013
+  journal: Proceedings of the National Academy of Sciences
+  doi_or_url: https://doi.org/10.1073/pnas.1305373110
+  citation_count: 424
+  is_high_impact: true
+  open_access: true
+  used_for:
+  - belief-update interpretation
+  - distinguishing surprising observations from cumulative model evidence
+  parameter_bindings:
+    analysis.objective_posterior: Bayesian posterior from cumulative bead evidence
+  notes: High-impact whitelist source; OpenAlex citation count and open-access status
+    checked 2026-07-27.

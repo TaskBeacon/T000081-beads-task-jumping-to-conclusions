@@ -1,0 +1,183 @@
+subinfo_fields:
+  - name: subject_id
+    type: int
+    constraints: {min: 101, max: 999, digits: 3}
+subinfo_mapping:
+  subject_id: 参与者编号
+  Participant Information: 参与者信息
+  registration_failed: 登记失败
+  registration_successful: 登记成功
+  invalid_input: "输入无效：{field}"
+window:
+  size: [1280, 800]
+  units: deg
+  screen: 0
+  bg_color: white
+  fullscreen: false
+  monitor_width_cm: 35.5
+  monitor_distance_cm: 57
+task:
+  task_name: Beads Task - Jumping-to-Conclusions
+  save_path: ./outputs/human
+  language: Chinese
+  voice_enabled: false
+  total_blocks: 1
+  total_trials: 4
+  trial_per_block: 4
+  conditions: [easy_left, easy_right, hard_left, hard_right]
+  key_list: [f, j, space, "1", "2", "3", "4", "5", "6"]
+  seed_mode: same_across_sub
+  delta: 0.0
+  random_seed: 81081
+  ratio_easy: 0.85
+  ratio_hard: 0.60
+  max_draws: 20
+  extreme_jtc_max_draws: 2
+  confidence_values: [50, 60, 70, 80, 90, 100]
+  sampling_with_replacement: true
+  keep_draws_visible: true
+  evidence_sequences:
+    easy_left: [orange, orange, orange, blue, orange, orange, orange, blue, orange, orange, orange, blue, orange, orange, blue, orange, orange, orange, orange, orange]
+    easy_right: [blue, blue, blue, orange, blue, blue, blue, orange, blue, blue, blue, orange, blue, blue, orange, blue, blue, blue, blue, blue]
+    hard_left: [orange, blue, blue, orange, orange, blue, orange, orange, orange, blue, orange, orange, orange, orange, blue, blue, orange, blue, blue, orange]
+    hard_right: [blue, orange, orange, blue, blue, orange, blue, blue, blue, orange, blue, blue, blue, blue, orange, orange, blue, orange, orange, blue]
+  phase_order: [instruction, ratio_preview, evidence, confidence, iti, good_bye]
+timing:
+  preview_duration: 2.5
+  decision_window: 60.0
+  confidence_window: 30.0
+  iti_duration: 0.5
+stimuli:
+  instruction:
+    type: text
+    font: SimHei
+    text: |
+      屏幕上会出现两个装有橙色和蓝色珠子的罐子。
+      两个罐子的颜色比例相反，电脑会秘密选中其中一个罐子。
+
+      珠子将从被选中的罐子中逐颗取出；每次看完后，珠子都会放回原罐。
+      您可以查看更多珠子，也可以随时判断珠子来自哪个罐子。
+
+      F = 选择左罐     J = 选择右罐     空格 = 再取一颗珠子
+
+      作出选择后，请报告您的信心程度。
+      按空格开始。
+    color: black
+    height: 0.62
+    wrapWidth: 25
+    pos: [0, 0]
+  preview_heading:
+    type: text
+    font: SimHei
+    text: "本轮的两个候选罐（比例 {ratio}）"
+    color: black
+    height: 0.72
+    wrapWidth: 24
+    pos: [0, 4.8]
+  jar_outline:
+    type: rect
+    width: 5.0
+    height: 6.0
+    fillColor: "#F8F8F8"
+    lineColor: "#333333"
+    lineWidth: 2
+    pos: [0, 0]
+  bead:
+    type: circle
+    radius: 0.3
+    fillColor: "#E67E22"
+    lineColor: "#E67E22"
+    lineWidth: 1
+    pos: [0, 0]
+  jar_label_left:
+    type: text
+    font: SimHei
+    text: "左罐：{majority_pct}% 橙色 / {minority_pct}% 蓝色"
+    color: black
+    height: 0.48
+    wrapWidth: 9
+    pos: [-4.8, -3.35]
+  jar_label_right:
+    type: text
+    font: SimHei
+    text: "右罐：{minority_pct}% 橙色 / {majority_pct}% 蓝色"
+    color: black
+    height: 0.48
+    wrapWidth: 9
+    pos: [4.8, -3.35]
+  draw_counter:
+    type: text
+    font: SimHei
+    text: "已查看 {draw_count} / {max_draws} 颗珠子"
+    color: black
+    height: 0.64
+    wrapWidth: 20
+    pos: [0, 4.4]
+  evidence_prompt:
+    type: text
+    font: SimHei
+    text: "请继续取珠，或选择您认为的来源罐。"
+    color: black
+    height: 0.62
+    wrapWidth: 24
+    pos: [0, -3.4]
+  confidence_prompt:
+    type: text
+    font: SimHei
+    text: |
+      您对刚才的判断有多大信心？
+
+      1        2        3        4        5        6
+      50%     60%     70%     80%     90%    100%
+    color: black
+    height: 0.64
+    wrapWidth: 25
+    pos: [0, 0]
+  blank:
+    type: text
+    font: SimHei
+    text: ""
+    color: black
+    height: 0.5
+    pos: [0, 0]
+  good_bye:
+    type: text
+    font: SimHei
+    text: |
+      任务完成
+
+      已完成判断：{completed} / 4
+      平均取珠数：{mean_dtd}
+      两颗以内作答次数：{extreme_count}
+
+      按空格退出。
+    color: black
+    height: 0.64
+    wrapWidth: 24
+    pos: [0, 0]
+triggers:
+  map:
+    experiment_start: 1
+    block_start: 10
+    preview_easy: 20
+    preview_hard: 21
+    evidence_easy: 30
+    evidence_hard: 31
+    draw_more: 40
+    choose_left: 41
+    choose_right: 42
+    decision_timeout: 43
+    confidence: 50
+    confidence_1: 51
+    confidence_2: 52
+    confidence_3: 53
+    confidence_4: 54
+    confidence_5: 55
+    confidence_6: 56
+    confidence_timeout: 57
+    iti: 60
+    block_end: 90
+    experiment_end: 99
+  driver: {type: serial_url, url: "loop://"}
+  policy: {strict: false}
+  timing: {post_delay_s: 0.001}

@@ -1,0 +1,62 @@
+subinfo_fields:
+  - {name: subject_id, type: int, constraints: {min: 101, max: 999, digits: 3}}
+subinfo_mapping: {subject_id: 参与者编号}
+window: {size: [1280, 800], units: deg, screen: 0, bg_color: white, fullscreen: false, monitor_width_cm: 35.5, monitor_distance_cm: 57}
+task:
+  task_name: Beads Task - Jumping-to-Conclusions
+  save_path: ./outputs/sim
+  language: Chinese
+  voice_enabled: false
+  total_blocks: 1
+  total_trials: 2
+  trial_per_block: 2
+  conditions: [easy_left, hard_right]
+  key_list: [f, j, space, "1", "2", "3", "4", "5", "6"]
+  seed_mode: same_across_sub
+  delta: 0.0
+  random_seed: 81081
+  ratio_easy: 0.85
+  ratio_hard: 0.60
+  max_draws: 20
+  extreme_jtc_max_draws: 2
+  confidence_values: [50, 60, 70, 80, 90, 100]
+  sampling_with_replacement: true
+  keep_draws_visible: true
+  evidence_sequences:
+    easy_left: [orange, orange, orange, blue, orange, orange, orange, blue, orange, orange, orange, blue, orange, orange, blue, orange, orange, orange, orange, orange]
+    easy_right: [blue, blue, blue, orange, blue, blue, blue, orange, blue, blue, blue, orange, blue, blue, orange, blue, blue, blue, blue, blue]
+    hard_left: [orange, blue, blue, orange, orange, blue, orange, orange, orange, blue, orange, orange, orange, orange, blue, blue, orange, blue, blue, orange]
+    hard_right: [blue, orange, orange, blue, blue, orange, blue, blue, blue, orange, blue, blue, blue, blue, orange, orange, blue, orange, orange, blue]
+  phase_order: [instruction, ratio_preview, evidence, confidence, iti, good_bye]
+timing: {preview_duration: 2.5, decision_window: 60.0, confidence_window: 30.0, iti_duration: 0.5}
+stimuli:
+  instruction: {type: text, font: SimHei, text: "F 左罐，J 右罐，空格继续。按空格开始。", color: black}
+  preview_heading: {type: text, font: SimHei, text: "候选罐（{ratio}）", color: black, pos: [0, 4.8]}
+  jar_outline: {type: rect, width: 5.0, height: 6.0, fillColor: "#F8F8F8", lineColor: "#333333", lineWidth: 2}
+  bead: {type: circle, radius: 0.3, fillColor: "#E67E22", lineColor: "#E67E22"}
+  jar_label_left: {type: text, font: SimHei, text: "左罐：{majority_pct}% 橙 / {minority_pct}% 蓝", color: black, height: 0.48, pos: [-4.8, -3.35]}
+  jar_label_right: {type: text, font: SimHei, text: "右罐：{minority_pct}% 橙 / {majority_pct}% 蓝", color: black, height: 0.48, pos: [4.8, -3.35]}
+  draw_counter: {type: text, font: SimHei, text: "{draw_count}/{max_draws}", color: black, pos: [0, 4.4]}
+  evidence_prompt: {type: text, font: SimHei, text: "继续取珠或选择来源罐", color: black, pos: [0, -3.4]}
+  confidence_prompt: {type: text, font: SimHei, text: "1 50%  2 60%  3 70%  4 80%  5 90%  6 100%", color: black}
+  blank: {type: text, font: SimHei, text: ""}
+  good_bye: {type: text, font: SimHei, text: "{completed} {mean_dtd} {extreme_count}", color: black}
+triggers:
+  map: {experiment_start: 1, block_start: 10, preview_easy: 20, preview_hard: 21, evidence_easy: 30, evidence_hard: 31, draw_more: 40, choose_left: 41, choose_right: 42, decision_timeout: 43, confidence: 50, confidence_1: 51, confidence_2: 52, confidence_3: 53, confidence_4: 54, confidence_5: 55, confidence_6: 56, confidence_timeout: 57, iti: 60, block_end: 90, experiment_end: 99}
+  driver: {type: serial_url, url: "loop://"}
+  policy: {strict: false}
+sim:
+  output_dir: outputs/sim
+  seed: 81081
+  participant_id: sim001
+  session_id: sub-sim001_task-beads-task_seed81081
+  log_path: outputs/sim/sub-sim001_task-beads-task_seed81081_sim_events.jsonl
+  policy: strict
+  default_rt_s: 0.02
+  clamp_rt: true
+  enable_scaling: true
+  timing_scale: 0.05
+  min_frames: 1
+  responder:
+    type: scripted
+    kwargs: {key: "5", rt_s: 0.02}

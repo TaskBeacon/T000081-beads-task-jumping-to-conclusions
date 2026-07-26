@@ -1,0 +1,1 @@
+"""Beads Task trial implementation."""
