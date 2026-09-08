@@ -43,7 +43,7 @@ stimuli:
   good_bye: {type: text, font: SimHei, text: "{completed} {mean_dtd} {extreme_count}", color: black}
 triggers:
   map: {experiment_start: 1, block_start: 10, preview_easy: 20, preview_hard: 21, evidence_easy: 30, evidence_hard: 31, draw_more: 40, choose_left: 41, choose_right: 42, decision_timeout: 43, confidence: 50, confidence_1: 51, confidence_2: 52, confidence_3: 53, confidence_4: 54, confidence_5: 55, confidence_6: 56, confidence_timeout: 57, iti: 60, block_end: 90, experiment_end: 99}
-  driver: {type: serial_url, url: "loop://"}
+  driver: {type: mock, print_codes: true}
   policy: {strict: false}
 sim:
   output_dir: outputs/sim_sampler

@@ -43,7 +43,7 @@ stimuli:
   good_bye: {type: text, font: SimHei, text: "完成 {completed}/4\n平均取珠数 {mean_dtd}\n两颗以内 {extreme_count}\n按空格退出", color: black, height: 0.64, wrapWidth: 24, pos: [0, 0]}
 triggers:
   map: {experiment_start: 1, block_start: 10, preview_easy: 20, preview_hard: 21, evidence_easy: 30, evidence_hard: 31, draw_more: 40, choose_left: 41, choose_right: 42, decision_timeout: 43, confidence: 50, confidence_1: 51, confidence_2: 52, confidence_3: 53, confidence_4: 54, confidence_5: 55, confidence_6: 56, confidence_timeout: 57, iti: 60, block_end: 90, experiment_end: 99}
-  driver: {type: serial_url, url: "loop://"}
+  driver: {type: mock, print_codes: true}
   policy: {strict: false}
   timing: {post_delay_s: 0.001}
 qa:
