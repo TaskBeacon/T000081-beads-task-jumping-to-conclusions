@@ -4,7 +4,7 @@
 |---|---|
 | Name | Beads Task / Jumping-to-Conclusions |
 | Version | 0.1.0 |
-| Date Updated | 2026-07-27 |
+| Date Updated | 2026-12-13 |
 | PsyFlow Version | Current local runtime |
 | PsychoPy Version | Current local runtime |
 | Modality | Behavioral |
@@ -108,3 +108,7 @@ draws to decision; decisions after no more than two draws were coded as
 extreme JTC. Secondary outcomes included choice accuracy, response time,
 confidence, and an equal-prior Bayesian posterior calculated from the evidence
 available at the stopping point.
+
+## Data and timing notes · 2026-12-13
+
+A decision is required to define `draws_to_decision`. Use `draws_observed` for the evidence count on every trial, including technical timeouts. Earlier versions populated both quantities under the decision field. Exclude timeout rows before combining old and new data. An unanswered choice skips confidence, while an unanswered rating preserves the choice. The last draw offers only jar selection. The reported mean is N/A if nobody decided on any trial. The fixed left/right sequence within each ratio remains predictable across repeated sessions.

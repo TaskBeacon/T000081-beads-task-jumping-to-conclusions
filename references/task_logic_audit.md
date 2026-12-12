@@ -81,13 +81,13 @@ Participant-facing wording and static stimuli are defined in `config/*.yaml`. `s
 
 - Screen name: `ratio_preview`
   - Stimulus IDs shown together: two `jar_outline` rectangles, 40 miniature `bead` circles, two `ratio_label` texts, and one `preview_heading`.
-  - Layout anchors: jar centers at `x=-5.2` and `x=+5.2`, heading at `y=5.1`, ratio labels at `y=-3.8`.
-  - Size/spacing: each jar is `5.0 x 6.0` degrees; bead grid is 5 columns x 4 rows with 0.72-degree spacing and 0.25-degree radius.
+  - Layout anchors: jar centers at `x=-4.8` and `x=+4.8`, heading at `y=4.8`, ratio labels at `y=-3.35`.
+  - Size/spacing: each jar is `5.0 x 6.0` degrees; bead grid is 5 columns x 4 rows with 0.75-degree horizontal and 0.9-degree vertical spacing and 0.25-degree radius.
   - Readability/overlap checks: labels remain below jar bounds; heading is above both jars; the 1280x800 QA window is the audit reference.
   - Rationale: candidates are perceptually grouped and equally sized, with no cue to the hidden source.
 - Screen name: `evidence_N`
   - Stimulus IDs shown together: up to 20 `bead` circles, `draw_counter`, and `evidence_prompt`.
-  - Layout anchors: bead history centered from `y=1.4` to `y=3.0`; counter at `y=4.7`; prompt at `y=-3.5`.
+  - Layout anchors: bead history centered from `y=0.65` to `y=1.95`; counter at `y=4.4`; prompt at `y=-3.4`.
   - Size/spacing: 10 columns x 2 rows, 1.05-degree horizontal and 1.3-degree vertical spacing, 0.38-degree radius.
   - Readability/overlap checks: history and text occupy separate vertical bands; prompt wrap width is 24 degrees.
   - Rationale: all evidence remains visible without exposing internal condition labels.
@@ -95,7 +95,7 @@ Participant-facing wording and static stimuli are defined in `config/*.yaml`. `s
   - Stimulus IDs shown together: one multiline `confidence_prompt`.
   - Layout anchors: centered at `[0, 0]`.
   - Size/spacing: 0.64-degree text, 25-degree wrap width.
-  - Readability/overlap checks: options are arranged on a single evenly spaced line below the question.
+  - Readability/overlap checks: options are arranged on two rows below the question.
   - Rationale: monotonic key-to-confidence mapping is visually explicit.
 
 ## 6. Trigger Plan
@@ -143,3 +143,7 @@ Participant-facing wording and static stimuli are defined in `config/*.yaml`. `s
 ## Contract Note
 
 Participant-facing labels, instructions, options, and fixed evidence sequences are config-defined. Trial code contains no participant-facing wording and does not generate experimental factors.
+
+## Data and timing notes · 2026-12-13
+
+A decision is required to define `draws_to_decision`. Use `draws_observed` for the evidence count on every trial, including technical timeouts. Earlier versions populated both quantities under the decision field. Exclude timeout rows before combining old and new data. An unanswered choice skips confidence, while an unanswered rating preserves the choice. The last draw offers only jar selection. The reported mean is N/A if nobody decided on any trial. The fixed left/right sequence within each ratio remains predictable across repeated sessions.

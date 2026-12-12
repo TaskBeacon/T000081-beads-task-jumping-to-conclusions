@@ -79,7 +79,7 @@ def _mixed_composition(
     total = 20
     minority_count = total - majority_count
     minority_positions = {
-        round((index + 1) * (total + 1) / (minority_count + 1)) - 1
+        int((index + 1) * (total + 1) / (minority_count + 1) + 0.5) - 1
         for index in range(minority_count)
     }
     return [
@@ -139,7 +139,7 @@ def make_evidence_display(
             draw_count=len(colors),
             max_draws=max_draws,
         ),
-        stim_bank.get("evidence_prompt"),
+        stim_bank.get("final_prompt" if len(colors) == max_draws else "evidence_prompt"),
     ]
     for index, color in enumerate(colors):
         col, row = index % 10, index // 10

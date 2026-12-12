@@ -54,6 +54,8 @@ def run_trial(
     block_name = str(block_id or "scored")
     data: dict[str, Any] = {
         "trial_id": trial_id,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
         "phase": "evidence",
         "block_id": block_name,
         "block_idx": int(block_idx or 0),
@@ -146,7 +148,9 @@ def run_trial(
         observed_sequence="|".join(observed),
         orange_draws=sum(color == "orange" for color in observed),
         blue_draws=sum(color == "blue" for color in observed),
-        draws_to_decision=draws_to_decision,
+        draws_observed=draws_to_decision,
+        decision_timed_out=choice_key is None,
+        draws_to_decision=draws_to_decision if choice_key else None,
         extreme_jtc=bool(
             choice_key is not None
             and draws_to_decision <= int(settings.extreme_jtc_max_draws)
@@ -199,6 +203,8 @@ def run_trial(
     data.update(
         confidence_key=str(confidence_key or ""),
         confidence_pct=confidence_pct,
+        confidence_presented=bool(choice_key),
+        confidence_timed_out=not confidence_key if choice_key else None,
     )
 
     iti = StimUnit("iti", win, kb, runtime=trigger_runtime).add_stim(

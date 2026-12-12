@@ -121,14 +121,15 @@ stimuli:
     height: 0.62
     wrapWidth: 24
     pos: [0, -3.4]
+  final_prompt: {type: text, font: SimHei, text: "已达到取珠上限，请选择来源罐。", color: black, height: 0.62, wrapWidth: 24, pos: [0, -3.4]}
   confidence_prompt:
     type: text
     font: SimHei
     text: |
       您对刚才的判断有多大信心？
 
-      1        2        3        4        5        6
-      50%     60%     70%     80%     90%    100%
+      1 = 50%     2 = 60%     3 = 70%
+      4 = 80%     5 = 90%     6 = 100%
     color: black
     height: 0.64
     wrapWidth: 25
@@ -146,7 +147,7 @@ stimuli:
     text: |
       任务完成
 
-      已完成判断：{completed} / 4
+      已完成判断：{completed} / {total_trials}
       平均取珠数：{mean_dtd}
       两颗以内作答次数：{extreme_count}
 

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Unreleased · 2026-12-13
+
+- Separate evidence viewed from decisions and export the full draw history with triggers.
+- Added regression tests, participant and mode identifiers, and consistent QA and simulation trace names.
+
 ## [0.1.0] - 2026-07-27
 
 ### Added

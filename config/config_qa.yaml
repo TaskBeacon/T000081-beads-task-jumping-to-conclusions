@@ -30,17 +30,114 @@ task:
   phase_order: [instruction, ratio_preview, evidence, confidence, iti, good_bye]
 timing: {preview_duration: 2.5, decision_window: 60.0, confidence_window: 30.0, iti_duration: 0.5}
 stimuli:
-  instruction: {type: text, font: SimHei, text: "两个候选罐的颜色比例相反。F 选左罐，J 选右罐，空格继续取珠。按空格开始。", color: black, height: 0.62, wrapWidth: 25, pos: [0, 0]}
-  preview_heading: {type: text, font: SimHei, text: "本轮的两个候选罐（比例 {ratio}）", color: black, height: 0.72, wrapWidth: 24, pos: [0, 4.8]}
-  jar_outline: {type: rect, width: 5.0, height: 6.0, fillColor: "#F8F8F8", lineColor: "#333333", lineWidth: 2, pos: [0, 0]}
-  bead: {type: circle, radius: 0.3, fillColor: "#E67E22", lineColor: "#E67E22", lineWidth: 1, pos: [0, 0]}
-  jar_label_left: {type: text, font: SimHei, text: "左罐：{majority_pct}% 橙色 / {minority_pct}% 蓝色", color: black, height: 0.48, wrapWidth: 9, pos: [-4.8, -3.35]}
-  jar_label_right: {type: text, font: SimHei, text: "右罐：{minority_pct}% 橙色 / {majority_pct}% 蓝色", color: black, height: 0.48, wrapWidth: 9, pos: [4.8, -3.35]}
-  draw_counter: {type: text, font: SimHei, text: "已查看 {draw_count} / {max_draws} 颗珠子", color: black, height: 0.64, wrapWidth: 20, pos: [0, 4.4]}
-  evidence_prompt: {type: text, font: SimHei, text: "请继续取珠，或选择您认为的来源罐。", color: black, height: 0.62, wrapWidth: 24, pos: [0, -3.4]}
-  confidence_prompt: {type: text, font: SimHei, text: "判断信心？\n\n1  50%    2  60%    3  70%    4  80%    5  90%    6  100%", color: black, height: 0.64, wrapWidth: 25, pos: [0, 0]}
-  blank: {type: text, font: SimHei, text: "", color: black, height: 0.5, pos: [0, 0]}
-  good_bye: {type: text, font: SimHei, text: "完成 {completed}/4\n平均取珠数 {mean_dtd}\n两颗以内 {extreme_count}\n按空格退出", color: black, height: 0.64, wrapWidth: 24, pos: [0, 0]}
+  instruction:
+    type: text
+    font: SimHei
+    text: |
+      屏幕上会出现两个装有橙色和蓝色珠子的罐子。
+      两个罐子的颜色比例相反，电脑会秘密选中其中一个罐子。
+
+      珠子将从被选中的罐子中逐颗取出；每次看完后，珠子都会放回原罐。
+      您可以查看更多珠子，也可以随时判断珠子来自哪个罐子。
+
+      F = 选择左罐     J = 选择右罐     空格 = 再取一颗珠子
+
+      作出选择后，请报告您的信心程度。
+      按空格开始。
+    color: black
+    height: 0.62
+    wrapWidth: 25
+    pos: [0, 0]
+  preview_heading:
+    type: text
+    font: SimHei
+    text: "本轮的两个候选罐（比例 {ratio}）"
+    color: black
+    height: 0.72
+    wrapWidth: 24
+    pos: [0, 4.8]
+  jar_outline:
+    type: rect
+    width: 5.0
+    height: 6.0
+    fillColor: "#F8F8F8"
+    lineColor: "#333333"
+    lineWidth: 2
+    pos: [0, 0]
+  bead:
+    type: circle
+    radius: 0.3
+    fillColor: "#E67E22"
+    lineColor: "#E67E22"
+    lineWidth: 1
+    pos: [0, 0]
+  jar_label_left:
+    type: text
+    font: SimHei
+    text: "左罐：{majority_pct}% 橙色 / {minority_pct}% 蓝色"
+    color: black
+    height: 0.48
+    wrapWidth: 9
+    pos: [-4.8, -3.35]
+  jar_label_right:
+    type: text
+    font: SimHei
+    text: "右罐：{minority_pct}% 橙色 / {majority_pct}% 蓝色"
+    color: black
+    height: 0.48
+    wrapWidth: 9
+    pos: [4.8, -3.35]
+  draw_counter:
+    type: text
+    font: SimHei
+    text: "已查看 {draw_count} / {max_draws} 颗珠子"
+    color: black
+    height: 0.64
+    wrapWidth: 20
+    pos: [0, 4.4]
+  evidence_prompt:
+    type: text
+    font: SimHei
+    text: "请继续取珠，或选择您认为的来源罐。"
+    color: black
+    height: 0.62
+    wrapWidth: 24
+    pos: [0, -3.4]
+  final_prompt: {type: text, font: SimHei, text: "已达到取珠上限，请选择来源罐。", color: black, height: 0.62, wrapWidth: 24, pos: [0, -3.4]}
+  confidence_prompt:
+    type: text
+    font: SimHei
+    text: |
+      您对刚才的判断有多大信心？
+
+      1 = 50%     2 = 60%     3 = 70%
+      4 = 80%     5 = 90%     6 = 100%
+    color: black
+    height: 0.64
+    wrapWidth: 25
+    pos: [0, 0]
+  blank:
+    type: text
+    font: SimHei
+    text: ""
+    color: black
+    height: 0.5
+    pos: [0, 0]
+  good_bye:
+    type: text
+    font: SimHei
+    text: |
+      任务完成
+
+      已完成判断：{completed} / {total_trials}
+      平均取珠数：{mean_dtd}
+      两颗以内作答次数：{extreme_count}
+
+      按空格退出。
+    color: black
+    height: 0.64
+    wrapWidth: 24
+    pos: [0, 0]
 triggers:
   map: {experiment_start: 1, block_start: 10, preview_easy: 20, preview_hard: 21, evidence_easy: 30, evidence_hard: 31, draw_more: 40, choose_left: 41, choose_right: 42, decision_timeout: 43, confidence: 50, confidence_1: 51, confidence_2: 52, confidence_3: 53, confidence_4: 54, confidence_5: 55, confidence_6: 56, confidence_timeout: 57, iti: 60, block_end: 90, experiment_end: 99}
   driver: {type: mock, print_codes: true}

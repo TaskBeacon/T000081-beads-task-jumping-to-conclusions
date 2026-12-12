@@ -48,13 +48,13 @@ def run(options):
 
         settings = TaskSettings.from_dict(config["task_config"])
         settings.add_subinfo(subject)
+        settings.run_mode = options.mode
         if output_dir is not None:
             settings.save_path = str(output_dir)
-        if options.mode == "qa" and output_dir is not None:
             output_dir.mkdir(parents=True, exist_ok=True)
-            settings.res_file = str(output_dir / "qa_trace.csv")
-            settings.log_file = str(output_dir / "qa_psychopy.log")
-            settings.json_file = str(output_dir / "qa_settings.json")
+            settings.res_file = str(output_dir / f"{options.mode}_trace.csv")
+            settings.log_file = str(output_dir / f"{options.mode}_psychopy.log")
+            settings.json_file = str(output_dir / f"{options.mode}_settings.json")
 
         settings.triggers = config["trigger_config"]
         triggers = (
@@ -100,14 +100,15 @@ def run(options):
         mean_dtd = (
             sum(float(row["draws_to_decision"]) for row in completed) / len(completed)
             if completed
-            else 0.0
+            else None
         )
         extreme_count = sum(bool(row.get("extreme_jtc")) for row in completed)
         StimUnit("good_bye", win, kb, runtime=triggers).add_stim(
             bank.get_and_format(
                 "good_bye",
                 completed=len(completed),
-                mean_dtd=f"{mean_dtd:.2f}",
+                mean_dtd=f"{mean_dtd:.2f}" if mean_dtd is not None else "N/A",
+                total_trials=len(rows),
                 extreme_count=extreme_count,
             )
         ).wait_and_continue(terminate=True)
